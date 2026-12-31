@@ -1,6 +1,17 @@
 {
  "builds": [
   {
+   "build": 4,
+   "version": "0.2.4",
+   "engine": "4.8",
+   "notes": "A livelier swarm that crawls, shoves and never stands still while it eats. People and cars no longer pass through things, and roads go around buildings. Golden bites are calmer, saves show on screen, and the game runs smoother.",
+   "pck": {
+    "file": "builds/4.pck",
+    "size": 29961852,
+    "sha256": "1e7ccfe520d750337911a1d339ab0a1f930b7b785af507413c451cefafcf6ca0"
+   }
+  },
+  {
    "build": 3,
    "version": "0.2.3",
    "engine": "4.8",
@@ -44,10 +55,10 @@
   }
  },
  "launcher": {
-  "build": 2,
-  "sum": "bf3d37b84439d49f",
-  "file": "launcher/2.pck",
-  "size": 19352064,
-  "sha256": "3b895094bba4ceb64d8a3f7c24e6c4f023bc0899d3d945f7d9ad9f9354ebee77"
+  "build": 3,
+  "sum": "93737b797176b640",
+  "file": "launcher/3.pck",
+  "size": 19453440,
+  "sha256": "c9aad61ddfb0ad89186a55f8f2b1412d89b6476a2907a9f347c05341dad34d34"
  }
 }
