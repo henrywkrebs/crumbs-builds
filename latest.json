@@ -1,6 +1,17 @@
 {
  "builds": [
   {
+   "build": 3,
+   "version": "0.2.3",
+   "engine": "4.8",
+   "notes": "New termite, new bites, charged jump and third person. Houses really collapse and nothing floats. Your swarm follows you, eats with you and helps you grow. Each size unlocks new food, upgrades no longer run out, and there is a minimap. From this build on you can update from inside the game.",
+   "pck": {
+    "file": "builds/3.pck",
+    "size": 29759820,
+    "sha256": "94808961a11b6472f679de894c71c5756f35e79c68acb1d3d163bedba688b828"
+   }
+  },
+  {
    "build": 2,
    "version": "0.2.2",
    "engine": "4.8",
@@ -31,5 +42,12 @@
     "sha256": "4ecd2ad44e9ed7444a86130572ea6d832358a2646de7ffca526e201afd7436d0"
    }
   }
+ },
+ "launcher": {
+  "build": 2,
+  "sum": "bf3d37b84439d49f",
+  "file": "launcher/2.pck",
+  "size": 19352064,
+  "sha256": "3b895094bba4ceb64d8a3f7c24e6c4f023bc0899d3d945f7d9ad9f9354ebee77"
  }
 }
