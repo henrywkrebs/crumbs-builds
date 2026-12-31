@@ -1,0 +1,24 @@
+{
+ "builds": [
+  {
+   "build": 1,
+   "version": "0.1.1",
+   "engine": "4.8",
+   "notes": "First playable planet: start as one termite in a kitchen and eat the whole world. New music, sharper planet.",
+   "pck": {
+    "file": "builds/1.pck",
+    "size": 17877544,
+    "sha256": "3164c82ca9f4d98d8962c7b48c5fc5517bfa6aad60965c0e5ccfc074e9c431bb"
+   }
+  }
+ ],
+ "runtime": {
+  "4.8": {
+   "windows": {
+    "file": "runtime/4.8-windows.zip",
+    "size": 37351006,
+    "sha256": "4ecd2ad44e9ed7444a86130572ea6d832358a2646de7ffca526e201afd7436d0"
+   }
+  }
+ }
+}
