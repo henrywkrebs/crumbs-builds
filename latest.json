@@ -1,6 +1,17 @@
 {
  "builds": [
   {
+   "build": 2,
+   "version": "0.2.2",
+   "engine": "4.8",
+   "notes": "The big rebuild: whole new world, people and look. Real jumping with air control, no more wall climbing, bite holes you can walk through, and it runs far lighter.",
+   "pck": {
+    "file": "builds/2.pck",
+    "size": 25434996,
+    "sha256": "182d63c38eb14611ffbeed1437be54d9b222d8d9aaa15ef7a2713e750c9661d3"
+   }
+  },
+  {
    "build": 1,
    "version": "0.1.1",
    "engine": "4.8",
